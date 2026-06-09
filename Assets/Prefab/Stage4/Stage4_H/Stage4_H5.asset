@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372e604d57a6072448a218f2357659a4, type: 3}
+  m_Name: Stage4_H5
+  m_EditorClassIdentifier: 
+  CarNum: 0
+  CarPos:
+  - {x: 0.5, y: 1.5, z: 0}
+  - {x: -0.5, y: -2.5, z: 0}
+  - {x: 1.5, y: -1.5, z: 0}
+  - {x: 2, y: 2.5, z: 0}
+  - {x: -2, y: 2.5, z: 0}
+  - {x: 1, y: 0.5, z: 0}
+  - {x: -1, y: -0.5, z: 0}
+  - {x: -1.5, y: 1, z: 0}
+  - {x: -2.5, y: 0, z: 0}
+  - {x: -2.5, y: -2, z: 0}
+  - {x: 2.5, y: -2, z: 0}
+  - {x: 2.5, y: 0, z: 0}
+  - {x: 0.5, y: -1, z: 0}
+  CarPrefab:
+  - {fileID: 4740859101309307509, guid: f9842691ef642bc498fa9eac09d1735b, type: 3}
+  - {fileID: 4740859101309307509, guid: f9842691ef642bc498fa9eac09d1735b, type: 3}
+  - {fileID: 6496199888138378153, guid: d6a0763c06da1c944a7fcb7d7cc2128e, type: 3}
+  - {fileID: 4951666206952480046, guid: dccb6896c3afbc54dbf87032f8233cdb, type: 3}
+  - {fileID: 4951666206952480046, guid: dccb6896c3afbc54dbf87032f8233cdb, type: 3}
+  - {fileID: 4951666206952480046, guid: dccb6896c3afbc54dbf87032f8233cdb, type: 3}
+  - {fileID: 4951666206952480046, guid: dccb6896c3afbc54dbf87032f8233cdb, type: 3}
+  - {fileID: 6845649474013489798, guid: a2443b77f844e5d47aa98981ee3a2749, type: 3}
+  - {fileID: 6845649474013489798, guid: a2443b77f844e5d47aa98981ee3a2749, type: 3}
+  - {fileID: 6845649474013489798, guid: a2443b77f844e5d47aa98981ee3a2749, type: 3}
+  - {fileID: 6845649474013489798, guid: a2443b77f844e5d47aa98981ee3a2749, type: 3}
+  - {fileID: 6845649474013489798, guid: a2443b77f844e5d47aa98981ee3a2749, type: 3}
+  - {fileID: 3817839199906661126, guid: 46095da37952f744aa0c8d4185705d05, type: 3}

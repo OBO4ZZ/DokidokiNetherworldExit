@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1501715310517045108
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3782600557372871252}
+  - component: {fileID: 6398983109535282358}
+  m_Layer: 0
+  m_Name: Scene Controller
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3782600557372871252
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501715310517045108}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 76.222374, y: 185.53415, z: -1.0935359}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6398983109535282358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501715310517045108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95fa70b142d4ff44286e18f4933d4b6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playType: 0
+  loadingPrefab: {fileID: 6569393899596472588, guid: 2e1d94211b2a3194d8abdf4bf0d6068d, type: 3}
+  difficultyManager: {fileID: 11400000, guid: 3e9c113b8930ad94090ac6a75e1b0872, type: 2}
+  scriptData: {fileID: 11400000, guid: 3eba8dfe7a7734845ac4caec621ae2ba, type: 2}
+  artGalleryData: {fileID: 11400000, guid: d6c4b94d5abc49c4dba100853f18054a, type: 2}
+  progressData: {fileID: 11400000, guid: 360301a95228ee14bad8fb4b128e2fc6, type: 2}
+  audioMixer: {fileID: 24100000, guid: 9ece1ae35118871429eae645d6a0942c, type: 2}
+  IsSceneMoving: 0

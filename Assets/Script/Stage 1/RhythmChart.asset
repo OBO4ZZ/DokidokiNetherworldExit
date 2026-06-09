@@ -1,0 +1,187 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68c369739b65c104f99d65393b0fb0a5, type: 3}
+  m_Name: RhythmChart
+  m_EditorClassIdentifier: 
+  Chart:
+  - Time: 8
+    key: 32
+  - Time: 8.5
+    key: 273
+  - Time: 9
+    key: 275
+  - Time: 9.5
+    key: 274
+  - Time: 10.5
+    key: 276
+  - Time: 11
+    key: 273
+  - Time: 11.5
+    key: 275
+  - Time: 12.5
+    key: 32
+  - Time: 13
+    key: 274
+  - Time: 13.5
+    key: 276
+  - Time: 14
+    key: 273
+  - Time: 14.75
+    key: 275
+  - Time: 15.5
+    key: 274
+  - Time: 16
+    key: 32
+  - Time: 16.5
+    key: 274
+  - Time: 17
+    key: 275
+  - Time: 17.5
+    key: 273
+  - Time: 18.5
+    key: 274
+  - Time: 19
+    key: 275
+  - Time: 19.5
+    key: 273
+  - Time: 20.5
+    key: 32
+  - Time: 21
+    key: 32
+  - Time: 21.5
+    key: 32
+  - Time: 22
+    key: 32
+  - Time: 22.75
+    key: 32
+  - Time: 23.5
+    key: 32
+  - Time: 24
+    key: 273
+  - Time: 24.5
+    key: 275
+  - Time: 27.5
+    key: 273
+  - Time: 28
+    key: 273
+  - Time: 28.5
+    key: 274
+  - Time: 29.5
+    key: 273
+  - Time: 30
+    key: 273
+  - Time: 30.5
+    key: 275
+  - Time: 31
+    key: 274
+  - Time: 31.5
+    key: 276
+  - Time: 32
+    key: 273
+  - Time: 33
+    key: 274
+  - Time: 33.5
+    key: 274
+  - Time: 34.75
+    key: 276
+  - Time: 35.25
+    key: 275
+  - Time: 37.25
+    key: 274
+  - Time: 37.75
+    key: 274
+  - Time: 38.25
+    key: 275
+  - Time: 38.75
+    key: 273
+  - Time: 39.25
+    key: 273
+  - Time: 40
+    key: 273
+  - Time: 41
+    key: 274
+  - Time: 41.5
+    key: 274
+  - Time: 43
+    key: 275
+  - Time: 43.5
+    key: 275
+  - Time: 44
+    key: 276
+  - Time: 46
+    key: 276
+  - Time: 46.5
+    key: 273
+  - Time: 47
+    key: 275
+  - Time: 47.5
+    key: 275
+  - Time: 49
+    key: 274
+  - Time: 49.5
+    key: 274
+  - Time: 50.5
+    key: 276
+  - Time: 51
+    key: 275
+  - Time: 51.5
+    key: 273
+  - Time: 53
+    key: 274
+  - Time: 53.5
+    key: 274
+  - Time: 54.5
+    key: 274
+  - Time: 55
+    key: 275
+  - Time: 55.5
+    key: 273
+  - Time: 56
+    key: 275
+  - Time: 57
+    key: 276
+  - Time: 57.5
+    key: 276
+  - Time: 58.5
+    key: 273
+  - Time: 59.5
+    key: 275
+  - Time: 60.5
+    key: 32
+  - Time: 61
+    key: 275
+  - Time: 61.5
+    key: 274
+  - Time: 62
+    key: 276
+  - Time: 62.5
+    key: 275
+  - Time: 63
+    key: 274
+  - Time: 63.5
+    key: 276
+  - Time: 64.5
+    key: 275
+  - Time: 68.5
+    key: 32
+  - Time: 69
+    key: 32
+  - Time: 69.5
+    key: 32
+  - Time: 70
+    key: 32
+  - Time: 70.5
+    key: 32
+  - Time: 71
+    key: 32
+  - Time: 71.5
+    key: 32
